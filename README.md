@@ -8,7 +8,11 @@ mod.io can't do that.
 It never changes your game files. At startup it merges your mods into a private copy of `initial.pak` and has the game open that copy.
 Remove the loader and you have the plain game back.
 
-It does nothing by itself. You need mods made for it, which are files ending in `.srmod`.
+It does nothing by itself. You need mods made for it, which are files ending in `.srmod`. These come with the loader already in
+their zips, so you don't need this download for them:
+
+- **Overdue Maintenance**, a QoL and bugfix pack: https://github.com/skoinks/overdue-maintenance
+- **Gearbox Overhaul**, real gear shifters: https://github.com/skoinks/gearbox-overhaul
 
 ## What it does
 
