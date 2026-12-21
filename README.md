@@ -2,66 +2,52 @@
 
 ![Sideloader](images/banner.png)
 
-A mod loader for SnowRunner on PC. It loads mods that change the game's scripts: new keys, new screens, new behaviour. Mods from
-mod.io can't do that.
+Mod loader for SnowRunner on PC. It loads script mods (`.srmod` files), which can add keys, screens and features that mod.io mods can't.
 
-It never changes your game files. At startup it merges your mods into a private copy of `initial.pak` and has the game open that copy.
-Remove the loader and you have the plain game back.
+Your game files are not changed. At startup the loader merges the mods into a copy of `initial.pak`, and the game opens that copy.
 
-It does nothing by itself. You need mods made for it, which are files ending in `.srmod`. These come with the loader already in
-their zips, so you don't need this download for them:
+## Mods
 
-- **Overdue Maintenance**, a QoL and bugfix pack: https://github.com/skoinks/overdue-maintenance
-- **Gearbox Overhaul**, real gear shifters: https://github.com/skoinks/gearbox-overhaul
+Both come with Sideloader in the zip, so you don't need to download it separately.
 
-## What it does
+- **Overdue Maintenance:** QoL and bugfix pack. https://github.com/skoinks/overdue-maintenance
+- **Gearbox Overhaul:** real gear shifters. https://github.com/skoinks/gearbox-overhaul
 
-- Adds a **MODS** entry to the main menu, with every mod's options and keys on one screen.
-- Keys can be changed there, for the keyboard and for a controller. Two mods on the same key are marked.
-- Several mods can change the same part of the game, and the loader fits them together.
-- Works with an `initial.pak` you've already edited. Where you and a mod changed the same file, yours is kept.
-- A mod that can't load is left out and the rest still load. A message at startup says which.
+## Features
 
-## What you need
+- A **MODS** screen in the main menu with every mod's options and keys.
+- Keys can be changed for the keyboard and the controller. Two mods on the same key are marked.
+- Several mods can change the same part of the game.
+- Works with a modded `initial.pak`. If you and a mod changed the same file, yours is kept.
+- A mod that can't load is left out, and a message at startup says why.
 
-- SnowRunner on PC. It's made for and tested on the Steam version.
-- **Ultimate ASI Loader**, 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`, next to `SnowRunner.exe`. Many mod setups already
-  have it. If yours doesn't, get it from https://github.com/ThirteenAG/Ultimate-ASI-Loader
+## Requirements
+
+- SnowRunner on PC. Tested on the Steam version.
+- [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
 
 ## Install
 
 1. Close the game.
-2. Download the newest zip from the Releases page, on the right.
-3. Copy the `scripts` folder from the zip into `SnowRunner\Sources\Bin`. You should have `Sources\Bin\scripts\srloader.asi`.
-4. Start the game. The main menu has a MODS entry.
+2. Download the zip from Releases.
+3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
+4. Put mods (`.srmod` files) in `Sources\Bin\scripts\srmods`.
 
-To update, copy the new `scripts` folder over the old one. Your settings are kept.
+To update, copy the new `scripts` folder over the old one. If a mod's zip has an older `srloader.asi` than yours, keep yours. The first
+line of `srloader.log` shows the version.
 
-## Adding and removing mods
+To uninstall, delete `scripts\srloader.asi` and `scripts\srmods`.
 
-Put a mod's `.srmod` file in `Sources\Bin\scripts\srmods` and restart the game. To remove a mod, delete its file.
+## Problems
 
-Some mods come with their own copy of `srloader.asi`. If Windows asks to replace it, keep the newer one. The first line of
-`srloader.log` says which version is running.
+- **No MODS entry in the main menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in
+  `Sources\Bin\scripts`.
+- **A mod stopped working after a game update:** it needs an update too.
 
-## Uninstall
+Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log`.
 
-Delete `scripts\srloader.asi` and the `scripts\srmods` folder. Nothing else was changed. Leave `dinput8.dll` if other mods use it.
+## Terms
 
-The merged copy is in `%LOCALAPPDATA%\SrModLoader`, and you can delete that folder too.
+Free to use. Please don't reupload or modify it. The source code is not included.
 
-## If something's wrong
-
-- **No MODS entry in the menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in `Sources\Bin\scripts`.
-- **A mod is missing:** the message at startup says why.
-- **After a game update:** a mod may switch itself off until it's updated.
-
-The log is `Documents\My Games\SnowRunner\srloader.log`. Please attach it when you report a problem in Issues.
-
-## Source and terms
-
-This repo has the downloads and the bug reports, not the source code.
-
-Sideloader is free to use. Please don't reupload or modify it. Link here instead.
-
-Sideloader is a fan project. It isn't made or endorsed by Saber Interactive or Focus Entertainment.
+Not affiliated with Saber Interactive or Focus Entertainment.
