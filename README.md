@@ -16,6 +16,7 @@ Both come with Sideloader in the zip, so you don't need to download it separatel
 ## Features
 
 - A **MODS** screen in the main menu with every mod's options and keys.
+- A **MODS** tab in the in-game Settings, to change them while you play. Options that need a restart are only in the main menu.
 - Keys can be changed for the keyboard and the controller. Two mods on the same key are marked.
 - Several mods can change the same part of the game.
 - Works with a modded `initial.pak`. If you and a mod changed the same file, yours is kept.
