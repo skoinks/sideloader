@@ -8,10 +8,11 @@ Your game files are not changed. At startup the loader merges the mods into a co
 
 ## Mods
 
-Both come with Sideloader in the zip, so you don't need to download it separately.
+They all come with Sideloader in the zip, so you don't need to download it separately.
 
 - **Overdue Maintenance:** QoL and bugfix pack. https://github.com/skoinks/overdue-maintenance
 - **Gearbox Overhaul:** real gear shifters. https://github.com/skoinks/gearbox-overhaul
+- **Walk Around:** get out of the truck and walk. https://github.com/skoinks/walk-around
 
 ## Features
 
