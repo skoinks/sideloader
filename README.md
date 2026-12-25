@@ -43,8 +43,9 @@ On Linux or a Steam Deck, Proton doesn't load `dinput8.dll` by itself. In Steam,
 WINEDLLOVERRIDES="dinput8=n,b" %command%
 ```
 
-To update, copy the new `scripts` folder over the old one. If a mod's zip has an older `srloader.asi` than yours, keep yours. The first
-line of `srloader.log` shows the version.
+To update, copy the new `scripts` folder over the old one. `srloader.asi` is the same file in all my mods, and the newest version is always
+on the [Releases page](https://github.com/skoinks/sideloader/releases/latest). If a mod's zip has an older one than yours, keep yours. The
+first line of `srloader.log` shows the version.
 
 To uninstall, delete `scripts\srloader.asi` and `scripts\srmods`.
 
