@@ -24,6 +24,7 @@ They all come with Sideloader in the zip, so you don't need to download it separ
   key are marked.
 - Several mods can change the same part of the game.
 - Works with a modded `initial.pak`. If you and a mod changed the same file, yours is kept.
+- The MODS screen is in the game's language, translated by AI (corrections are welcome).
 - A mod that can't load is left out, and a message at startup says why.
 
 ## Requirements
