@@ -13,6 +13,7 @@ They all come with Sideloader in the zip, so you don't need to download it separ
 - **Overdue Maintenance:** QoL and bugfix pack. https://github.com/skoinks/overdue-maintenance
 - **Gearbox Overhaul:** real gear shifters. https://github.com/skoinks/gearbox-overhaul
 - **Walk Around:** get out of the truck and walk. https://github.com/skoinks/walk-around
+- **Exterior Gauges:** the truck's own dials in the outside view. https://github.com/skoinks/exterior-gauges
 
 ## Features
 
