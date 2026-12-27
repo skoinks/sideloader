@@ -56,6 +56,8 @@ To uninstall, delete `scripts\srloader.asi` and `scripts\srmods`.
 
 - **No MODS entry in the main menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in
   `Sources\Bin\scripts`.
+- **"The game had opened its files before the Sideloader was started":** start the game again. If it happens often, use Ultimate ASI Loader
+  as `dinput8.dll` and keep `srloader.asi` in `Sources\Bin\scripts`.
 - **A mod stopped working after a game update:** it needs an update too.
 
 Report problems in Issues and attach `Documents\My Games\SnowRunner\srloader.log`.
