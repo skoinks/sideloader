@@ -14,7 +14,7 @@ They all come with Sideloader in the zip, so you don't need to download it separ
 - **Gearbox Overhaul:** real gear shifters. https://github.com/skoinks/gearbox-overhaul
 - **Walk Around:** get out of the truck and walk. https://github.com/skoinks/walk-around
 - **Gauges Overhaul:** the truck's own dials in the outside view. https://github.com/skoinks/exterior-gauges
-- **Weather Effects Overhaul:** working wipers, and rain, snow and mud on the windshield. https://github.com/skoinks/weather-effects-overhaul
+- **Weather Effects Overhaul:** working wipers, and weather that changes by itself. https://github.com/skoinks/weather-effects-overhaul
 
 ## Features
 
