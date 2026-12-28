@@ -15,6 +15,7 @@ They all come with Sideloader in the zip, so you don't need to download it separ
 - **Walk Around:** get out of the truck and walk. https://github.com/skoinks/walk-around
 - **Gauges Overhaul:** the truck's own dials in the outside view. https://github.com/skoinks/exterior-gauges
 - **Weather Effects Overhaul:** working wipers, and weather that changes by itself. https://github.com/skoinks/weather-effects-overhaul
+- **Immersive Minimap and GPS:** a minimap in the corner and a GPS on the dash. https://github.com/skoinks/immersive-minimap-and-gps
 
 ## Features
 
