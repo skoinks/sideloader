@@ -40,6 +40,8 @@ They all come with Sideloader in the zip, so you don't need to download it separ
 3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
 4. Put mods (`.srmod` files) in `Sources\Bin\scripts\srmods`.
 
+It also installs through Spotter Launcher. The `.modinfo.json` and `.banner.png` files in the zip are for it.
+
 On Linux or a Steam Deck, Proton doesn't load `dinput8.dll` by itself. In Steam, set the game's launch options to:
 
 ```
