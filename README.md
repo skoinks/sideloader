@@ -30,7 +30,7 @@ They all come with Sideloader in the zip, so you don't need to download it separ
 
 ## Requirements
 
-- SnowRunner on PC. Tested on the Steam version.
+- SnowRunner on PC, Steam or Epic.
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
 
 ## Install
