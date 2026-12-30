@@ -18,7 +18,7 @@ They all come with Sideloader in the zip, so you don't need to download it separ
 
 ## Features
 
-- A **MODS** screen in the main menu with every mod's options and keys.
+- A **MODS** screen in the main menu with every mod's options and keys, and a tab for each kind of mod.
 - A **MODS** tab in the in-game Settings, to change them while you play. Options that need a restart are greyed out
   there and are changed in the main menu.
 - Keys can be changed for the keyboard, a controller and the buttons of a steering wheel. A controller key can be any button, or two pressed together. Two mods on the same
