@@ -1,4 +1,4 @@
-# Sideloader
+# Sideloader - Mod Loader
 
 ![Sideloader](images/banner.png)
 
