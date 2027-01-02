@@ -2,6 +2,8 @@
 
 ![Sideloader](images/banner.png)
 
+**Discord: [Skoinks's Tech Emporium](https://discord.gg/5sax6hjRY)**
+
 Mod loader for SnowRunner on PC. It loads script mods (`.srmod` files), which can add keys, screens and features that mod.io mods can't.
 
 Your game files are not changed. At startup the loader merges the mods into a copy of `initial.pak`, and the game opens that copy.
